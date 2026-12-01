@@ -1,0 +1,9 @@
+description: "Stiffness for Swift: force per length, in newtons per metre, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
