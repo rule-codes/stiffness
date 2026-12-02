@@ -16,7 +16,7 @@ extension `Stiffness Tests` {
 
     @Suite struct `A stiffness is a force over a length` {
         @Test func `Its dimension balances`() {
-            #expect(Stiffness.dimension == Force.dimension / Measure<1, Space.Physical>.dimension)
+            #expect(Stiffness.dimension == Force.dimension / Space::Space.Measure<1, Space.Physical>.dimension)
         }
 
         @Test func `A force over a length, and back`() {
@@ -28,7 +28,7 @@ extension `Stiffness Tests` {
 
     @Suite struct `Cubic stiffness is a force per cube of a length` {
         @Test func `Its dimension balances`() {
-            let length = Measure<1, Space.Physical>.dimension
+            let length = Space::Space.Measure<1, Space.Physical>.dimension
             #expect(Stiffness.Cubic.dimension == Force.dimension / (length * length * length))
         }
 
