@@ -1,4 +1,3 @@
-/// Stiffness: how much force a spring needs per length, stored in newtons per metre.
 public enum Stiffness {}
 
 extension Stiffness: Quantity.Kind {
@@ -6,6 +5,5 @@ extension Stiffness: Quantity.Kind {
 }
 
 extension Stiffness {
-    /// An amount of stiffness, its scalar in newtons per metre.
     public typealias Value<Scalar> = Tagged<Stiffness, Scalar>
 }

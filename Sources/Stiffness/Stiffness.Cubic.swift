@@ -1,6 +1,4 @@
 extension Stiffness {
-    /// Cubic stiffness: how much a spring that hardens as it is pressed adds per cube of its stretch, its force
-    /// growing as k₃ x³, stored in newtons per cubic metre.
     public enum Cubic {}
 }
 
@@ -9,6 +7,5 @@ extension Stiffness.Cubic: Quantity.Kind {
 }
 
 extension Stiffness.Cubic {
-    /// An amount of this kind, its scalar in newtons per cubic metre.
     public typealias Value<Scalar> = Tagged<Stiffness.Cubic, Scalar>
 }
